@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "투자관리",
+  "short_name": "투자관리",
+  "description": "투자관리 웹앱을 여는 시작 페이지",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F4F7",
+  "theme_color": "#2348A8",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "웹앱 주소 바꾸기", "short_name": "주소 바꾸기", "url": "./?setup" }
+  ]
+}
