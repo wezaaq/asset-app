@@ -1,10 +1,11 @@
 'use strict';
-// 투자관리 앱 시작 페이지 — service worker v1.0 (2026-11-26)
+// 투자관리 앱 시작 페이지 — service worker v1.1 (2026-11-26 · 아이콘 icons/v2)
 // 이 페이지 자기 파일만 폰에 저장해 두고(먼저 저장본으로 열고 · 뒤에서 새로 받아 둠),
 // 다른 주소(웹앱 · Google)로 가는 요청은 건드리지 않는다.
 
-const CACHE = 'asset-app-v1.0';
-const FILES = ['./', 'index.html', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
+const CACHE = 'asset-app-v1.1';
+const FILES = ['./', 'index.html', 'app.js', 'manifest.webmanifest',
+  'icons/v2/icon-192.png', 'icons/v2/icon-512.png', 'icons/v2/maskable-192.png', 'icons/v2/maskable-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
